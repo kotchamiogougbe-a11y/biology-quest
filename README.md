@@ -1,9 +1,9 @@
 # Biology Quest
 
-Page d'attente de Biology Quest, la plateforme des sciences de la vie de KOTCHAMI RUCHE.
+Le vivant à manipuler, de l'ADN à la Terre. Un produit de KOTCHAMI RUCHE. Version 0.1.0, version d'essai.
 
 Site : https://biologie.kotchami.com
 
-Ce dépôt contient seulement le site construit. Polices : `OFL-polices.txt`. Le reste appartient à son auteur, tous droits réservés pour l'instant.
+Ce dépôt contient seulement le site construit. Polices : `OFL-polices.txt`. Bibliothèque Preact : `LICENCES-bibliotheques.txt`. Contours des continents : Natural Earth, domaine public. Le reste appartient à son auteur, tous droits réservés pour l'instant.
 
 *Soli Deo Gloria*
