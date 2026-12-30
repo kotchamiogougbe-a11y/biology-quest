@@ -15,8 +15,17 @@
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <link rel="manifest" href="./app.webmanifest" />
     <style>html,body{background:#0b1430;margin:0}</style>
-    <script type="module" crossorigin src="./app-BDNcdvBU.js"></script>
-    <link rel="stylesheet" crossorigin href="./app-style-D9aBrI1z.css">
+    <script id="gardien">(function(){var V="0.8.2",K='bq:essai-version',S=navigator,sw;try{sw=S.serviceWorker}catch(e){}
+function read(){try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return{}}}function write(x){try{localStorage.setItem(K,JSON.stringify(x));return true}catch(e){return false}}
+var e=read(),known=e.v===V&&e.ok,n=e.v===V?(e.n||0)+1:1,kept=true,done=false,left=20;
+var from=null;try{from=e.v===V?e.from||null:e.ok?e.v:e.from||(localStorage.getItem('bq:intro')?'?':null)}catch(x){}
+if(!known){if(e.v!==V)try{var m=localStorage.getItem('bq:missions');if(m)localStorage.setItem('bq:secours:missions',m)}catch(x){}kept=write({v:V,n:n,ok:false,from:from})}
+function fail(){if(done||known||!kept)return;done=true;if(n<2){location.reload();return}var c=sw&&sw.controller;if(!c)return;var p=new MessageChannel();p.port1.onmessage=function(r){if(r.data){write({v:from,ok:true,back:V});location.reload()}};c.postMessage({retour:true},[p.port2])}
+addEventListener('error',function(x){var t=x.target;if(/ResizeObserver/.test(x.message||'')||(x.filename&&x.filename.indexOf(location.origin)))return;if(t&&t!==window&&!(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&t.rel==='stylesheet')))return;fail()},true);
+var w=setInterval(function(){if(!document.hidden&&--left<=0){clearInterval(w);fail()}},1000);
+window.gardien={version:V,back:e.v===V&&e.back||null,from:from,vivant:function(){clearInterval(w);if(done)return;done=true;if(!known)write({v:V,ok:true,from:from})},vu:function(){from=null;write({v:V,ok:true})}}})()</script>
+    <script type="module" crossorigin src="./app-CtieEWEO.js"></script>
+    <link rel="stylesheet" crossorigin href="./app-style-BK81L-bB.css">
   </head>
   <body>
     <div id="app"></div>

@@ -1,6 +1,6 @@
 # Biology Quest
 
-Le vivant à manipuler, de l'ADN à la Terre. Un produit de KOTCHAMI RUCHE. Version 0.8.1, version d'essai.
+Le vivant à manipuler, de l'ADN à la Terre. Un produit de KOTCHAMI RUCHE. Version 0.8.2, version d'essai.
 
 Site : https://biologie.kotchami.com
 
